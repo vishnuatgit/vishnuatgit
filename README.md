@@ -27,7 +27,7 @@ An ML data pipeline that validates supplier XML invoices, flags duplicate invoic
 
 ## Technical Skills
 
-- **Languages:** Python, TypeScript, JavaScript, SQL, C, Java (basic)
-- **Backend & Full-Stack:** FastAPI, Flask, Next.js, React, REST APIs, Prisma, SQLAlchemy, Alembic, httpx, asyncio
+- **Languages:** Python, JavaScript, SQL, C, Java (basic)
+- **Backend & Full-Stack:** FastAPI, Flask, REST APIs, SQLAlchemy, Alembic, httpx, asyncio
 - **Machine Learning & Data:** scikit-learn, Pandas, NumPy, LangChain, feature engineering
-- **Databases, Infra & Testing:** PostgreSQL, SQLite, Docker, GitHub Actions, Prometheus, Grafana, pytest, Vitest, Playwright, Locust, Ruff
+- **Databases, Infra & Testing:** PostgreSQL, SQLite, Docker, GitHub Actions, Prometheus, Grafana, pytest, Locust, Ruff
