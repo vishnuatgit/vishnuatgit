@@ -1,6 +1,6 @@
 # Chandana Vishnu Jayanth
 
-B.Tech Computer Science and Engineering (AI/ML) student focused on backend development, data pipelines, and applied machine learning. As an AI & ML intern at VSC DigiTech, I built a five-module sales and marketing intelligence platform on six months of e-commerce data covering 36,893 customers.
+B.Tech Computer Science and Engineering (AI/ML) student focused on backend development, data pipelines, and applied machine learning. As an AI & ML intern at VSC DigiTech, I built a five-module sales and marketing intelligence platform on 33 months of e-commerce data covering 36,893 customers.
 
 [Portfolio](https://vishnuatgit.github.io) | [LinkedIn](https://linkedin.com/in/vishnujayanth) | [Email](mailto:jayanthvishnu9@gmail.com)
 
@@ -14,9 +14,9 @@ B.Tech Computer Science and Engineering (AI/ML) student focused on backend devel
 Scores any public GitHub repo's engineering health from 0 to 100 across seven dimensions and checks its dependencies for known vulnerabilities (OSV.dev), as a web app, REST API, CLI and GitHub Action. Load-tested with Locust, and its scores are checked in CI against 13 recorded repositories (every mature library ranks above every toy repo); security-reviewed, supply-chain hardened, and run over the 500 most-starred Python repositories; 525 tests, CI on SQLite and PostgreSQL; installable with `pipx install archlens-cli`, and its GitHub Action is [on the Marketplace](https://github.com/marketplace/actions/archlens-health-check).
 
 ### [DeepBell](https://github.com/vishnuatgit/DeepBell)
-*FastAPI, LangChain, Google Gemini, scikit-learn, Prometheus, Grafana, SQLite, Docker* · [Live demo](https://deepbell.onrender.com) · [Case study](https://vishnuatgit.github.io/projects/deepbell.html) ([PDF](https://vishnuatgit.github.io/pdf/deepbell-case-study.pdf))
+*FastAPI, LangChain, LLM APIs (Gemini, Groq, Ollama), scikit-learn, Prometheus, Grafana, SQLite, Docker* · [Live demo](https://deepbell.onrender.com) · [Case study](https://vishnuatgit.github.io/projects/deepbell.html) ([PDF](https://vishnuatgit.github.io/pdf/deepbell-case-study.pdf))
 
-A self-monitoring SRE lab in FastAPI: it flags CPU and memory anomalies with an Isolation Forest, fires alert rules, traces each incident to a likely cause, writes incident reports with Gemini via LangChain (a built-in template without a key), exports Prometheus metrics and rolls back SQLite snapshots. A seeded benchmark of the real detector found 0 false incidents and 4 s detection and now gates CI, and a deterministic faithfulness evaluator checks each AI-written report against its incident record. 227 tests, CI passing; installable as a FastAPI library with `pip install "deepbell[fastapi]"`.
+A self-monitoring SRE lab in FastAPI: it flags CPU and memory anomalies with an Isolation Forest, fires alert rules, traces each incident to a likely cause, writes incident reports with an LLM via LangChain (Gemini, Groq or a local model; a built-in template without a key), exports Prometheus metrics and rolls back SQLite snapshots. A seeded benchmark of the real detector found 0 false incidents and 4 s detection and now gates CI, and a deterministic faithfulness evaluator checks each AI-written report against its incident record. 227 tests, CI passing; installable as a FastAPI library with `pip install "deepbell[fastapi]"`.
 
 ### [SupplyTrace](https://github.com/vishnuatgit/SupplyTrace)
 *Python, FastAPI, scikit-learn, Pandas, NumPy, SQLAlchemy, Docker* · [Live demo](https://supplytrace-fkpq.onrender.com) · [Case study](https://vishnuatgit.github.io/projects/supplytrace.html) ([PDF](https://vishnuatgit.github.io/pdf/supplytrace-case-study.pdf))
