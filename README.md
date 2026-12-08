@@ -23,6 +23,11 @@ A self-monitoring SRE lab in FastAPI: it flags CPU and memory anomalies with an 
 
 An ML data pipeline that validates supplier XML invoices, flags duplicate invoices, routes doubtful ones to a review queue with reviewer history and a vendor directory, and adds an experimental Random Forest risk score. Its rules are evaluated on 1,069 labelled invoices (precision and recall 1.0) and its duplicate detection on 520 pairs, both in CI; 28.9 invoices/s (p95 48 ms) in a local benchmark; security-reviewed, XXE-safe parsing and rate-limited; 317 tests, CI passing; command-line validator via `pipx install supplytrace`.
 
+### [SANKET](https://github.com/sukanya-2006/SANKET) · Smart India Hackathon 2026
+*FastAPI, Groq LLM, scikit-learn, Supabase* · [Live prototype](https://sanket-frontend.onrender.com)
+
+An early-warning system that triages safety incident reports for serious-injury and fatality precursors. As team lead of Signal-0 (a team of six), I owned evaluation and integration (64 of 131 commits across all branches): I built a cross-validated harness comparing an LLM classifier with a TF-IDF baseline (baseline F1 0.754 ± 0.077, 5-fold, on 114 of 173 gold-labelled reports), found and fixed a leaked train/test split and prompt contamination, and rewrote the labelling rubric.
+
 ---
 
 ## Technical Skills
