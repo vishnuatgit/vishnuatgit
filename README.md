@@ -23,6 +23,11 @@ A self-monitoring SRE lab in FastAPI: it flags CPU and memory anomalies with an 
 
 An ML data pipeline that validates supplier XML invoices, flags duplicate invoices, routes doubtful ones to a review queue with reviewer history and a vendor directory, and adds an experimental Random Forest risk score. Its rules are evaluated on 1,069 labelled invoices (precision and recall 1.0) and its duplicate detection on 520 pairs, both in CI; 28.9 invoices/s (p95 48 ms) in a local benchmark; security-reviewed, XXE-safe parsing and rate-limited; 317 tests, CI passing; command-line validator via `pipx install supplytrace`.
 
+### [OfferSeal](https://github.com/vishnuatgit/OfferSeal)
+*FastAPI, Ed25519 (JWS), pypdf, Tesseract OCR, Docker* · [Live demo](https://offerseal.onrender.com) · [Case study](https://vishnuatgit.github.io/projects/offerseal.html) ([PDF](https://vishnuatgit.github.io/pdf/offerseal-case-study.pdf))
+
+Proof that a job or internship offer is real, built first for Indian students and freshers. Companies publish their signing keys and official hiring channels in a `hiring.json` on their own website and seal each offer letter with a signed QR code; students scan it to see who signed the letter and whether it was changed. Offers with no proof get 21 warning-sign checks that quote the exact words that triggered them, from PDFs, Word files, emails and screenshots, in English, Hinglish and Hindi; it never calls a company a fraud. Its checks are gated in CI on a synthetic set (32/32 scams flagged, 0/28 false alarms) and 28 signed-letter attack fixtures; 1,165 tests, open source.
+
 ### [SANKET](https://github.com/sukanya-2006/SANKET) · Smart India Hackathon 2026
 *FastAPI, Groq LLM, scikit-learn, Supabase* · [Live prototype](https://sanket-frontend.onrender.com)
 
